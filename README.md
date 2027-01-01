@@ -55,7 +55,9 @@ Or in one step on recent versions: `/plugin install social-growth --marketplace 
 **Any other chatbot:** paste `SKILL.md` and `references/platform.md` into the chat or the project instructions. Saving your profile and log by itself needs an agent that can write files.
 
 ## First use
-Say, for example, "Make a Reel about my bakery's sourdough". Your agent asks a few questions and, if you agree, saves your answers in `social-profile.md`, **outside** the skill. Your details never become part of the skill, so you can share or update it safely.
+Say, for example, "Make a Reel about my bakery's sourdough". Your agent asks a few questions and, if you agree, saves your answers in one file, `~/.social-skills/social-profile.md`, **outside** the skills. All four skills share it, so you answer once. Each platform keeps its own log beside it, such as `social-log-x.csv`.
+
+These files are private. If you keep them in a project folder, add `social-profile.md` and `social-log-*.csv` to your `.gitignore` so that they are never published by accident.
 
 ## What makes them different
 - Each skill has a fact file where platform claims are marked: official, read in code, data from a count, or opinion, with the date they were checked.

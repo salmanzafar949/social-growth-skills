@@ -7,7 +7,7 @@
       "name": "social-growth",
       "source": "./",
       "description": "Plan, write, check and review posts for X, YouTube, Instagram and TikTok. Every platform claim says how sure it is.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "license": "MIT"
     }
   ]

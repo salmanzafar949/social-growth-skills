@@ -7,10 +7,11 @@ description: Plan, script, caption and review TikTok videos and photo posts, and
 
 ## Start here
 
-1. Find the person's profile: `social-profile.md` in the current folder, then `~/.social-skills/tiktok/social-profile.md`. Keep it outside the skill folder so that updating the skill never deletes it.
-2. No profile? If they want one post now, work from what they gave you, mark every missing fact as `[you: ...]`, and ask one question, about the gap that matters most (placeholders do not count as questions). Otherwise ask the seven questions marked with a star in `assets/profile-template.md`. Offer to save the answers in the second location above, and save only if they agree.
-3. Read the log beside the profile (`log.csv`) if it has rows. What worked on this account beats every general rule here.
-4. Read `references/platform.md` before giving advice about ranking, length, limits or labels. Each claim there says how sure we are and when it was checked. Platforms change often: if a check date is over three months old and the point matters, look it up again.
+1. **Find the profile.** One file, `social-profile.md`, serves every platform: look in the current folder, then in `~/.social-skills/`. Read "Everywhere" and the "TikTok" section. Facts from another platform's section stay there unless they say otherwise.
+2. **Profile found, but no TikTok section?** Ask only for the handle and the goal here, then offer to add the section. Do not ask again for anything under "Everywhere".
+3. **No profile?** If they want one post now, work from what they gave you, mark every missing fact as `[you: ...]`, and ask one question, about the gap that matters most (placeholders do not count as questions). Otherwise ask the seven questions marked with a star in `assets/profile-template.md`. Offer to save the answers, and save only if they agree: see "Files and privacy".
+4. Read this platform's log, `social-log-tiktok.csv`, beside the profile, if it has rows. What worked on this account beats every general rule here.
+5. Read `references/platform.md` before giving advice about ranking, length, limits or labels. Each claim there says how sure we are and when it was checked. Platforms change often: if a check date is over three months old and the point matters, look it up again.
 
 ## The core idea
 
@@ -24,6 +25,7 @@ On TikTok each video is judged mostly on its own. The app predicts whether *this
 | "give me ideas" | **Ideas** |
 | "write the caption" | **Caption and search** |
 | "turn this into a TikTok" | **Repurpose** |
+| "duet this", "stitch this" | **Duet and Stitch** |
 | "what should I post this week" | **Week plan** |
 | "stuck at 200 views" | **Diagnose** |
 
@@ -31,7 +33,7 @@ On TikTok each video is judged mostly on its own. The app predicts whether *this
 Ask what people in this niche type into search, what they argue about, and what they get wrong. Type the topic into TikTok search and note the suggestions. Turn the best question into a **series** with a fixed format, so that the next episode is easy to make and easy to recognise.
 
 ### Script
-1. Choose the aim. **Interaction:** 15-30 seconds, one joke, tip or moment. **Views and depth:** up to 2-3 minutes, if the story earns it. Anything between is fine when the story needs it. Do not stretch.
+1. Choose the aim, then the length. One joke, tip or moment: try 15-30 seconds. A story or lesson that earns it: up to 2-3 minutes. These come from brand accounts and are starting points, not rules. Do not stretch.
 2. First 2-3 seconds: start in the middle of the action. Show the strange thing, the result or the problem. No hello.
 3. Make the viewer wait for one thing, and pay it off before the end.
 4. Talk like a person to one friend. Change what we see whenever the point changes.
@@ -47,6 +49,13 @@ Suggest original voice first. A trending sound helps only if it fits. For a busi
 
 ### Repurpose
 Use the clean original, without another app's watermark. Cut the intro, open on the best moment, rewrite the text for TikTok, and check in the preview that no words sit under the buttons or the caption.
+
+### Duet and Stitch
+Use one only to add something: an answer, a correction, a next step, a reaction with a reason.
+1. The other creator's settings decide whether it is possible. If it is off, do not download and repost the video to get around it.
+2. **Permission to use the button is not agreement to everything.** Ask the creator first when the video shows a child, something private or painful, or when it will be used to sell. For a paid post, get a written yes.
+3. Credit them by name in the words or caption. Do not cut the clip so that it says something else. Criticise the idea, not the person.
+4. Tell the person that others can duet or stitch **their** videos too, and that they can turn this off for one video or for all.
 
 ### Ready to post
 For "get this ready", give: the file, caption, on-screen text, cover, sound, AI and partnership labels, and what to check in the preview. If a finished video never says the search phrase, put it in the caption and on screen.
@@ -68,7 +77,7 @@ Ask for average watch time and video length before naming a cause. Causes below 
 | Views from the wrong people | Mixed topics or unclear words | One topic for ten videos |
 | Near zero views | Review, a restriction, or not original | Check the account status and the video's notice |
 
-Wait a few days before judging: most views come in the first ten days, but not always on day one.
+Wait about a week before judging. In one study of brand accounts nearly all views came within ten days; a small or personal account may differ.
 
 ## Check before publishing
 1. Would a stranger stay after 3 seconds?
@@ -83,7 +92,9 @@ Wait a few days before judging: most views come in the first ten days, but not a
 - **Medical, legal, tax and investment claims:** give general information, not personal advice. A qualified person must confirm these claims before they go out. Say when someone should get professional or urgent help, and remind professionals to check their own advertising rules.
 - **They publish.** Do not post, reply, follow, like, message or change a profile unless they approve that exact text or action. Never automate engagement, and never buy or swap followers, likes or comments.
 - **Drafts are raw material.** Point out one line they should say in their own words.
-- **Be honest about AI and ads.** Use the platform's AI label when its rules ask for it, and its paid-partnership tool for sponsored posts.
+- **Be honest about AI and ads.** Use the platform's AI label when its rules ask for it, and its paid-partnership tool for sponsored posts. `references/platform.md` says what we could check.
+- **Never copy another person's voice or face** with AI, or make them seem to say or do something, without their clear permission. A label does not replace permission. Their own voice or face is their choice; the label rules still apply.
+- **Make it work for everyone.** Describe each picture in alt text: what matters in it, and any words on it. Read automatic captions and fix names, numbers and terms before publishing. Use strong contrast, and never let sound or colour alone carry the point.
 - **Use only media they have the right to use,** music included. Learn from other creators' structure; do not copy their words or footage.
 - **Local business or second language?** Nearby customers matter more than big numbers. Put the place in the words, and ask which language the customers speak.
 - **Protect other people.** No private details, and no identifiable people (above all children) without permission.
@@ -91,6 +102,21 @@ Wait a few days before judging: most views come in the first ten days, but not a
 
 ## Log and review
 
-After each post, when they share the numbers, add a row to `log.csv`:
+After each post, when they share the numbers, add a row to `social-log-tiktok.csv`, beside the profile:
 `date,url,series,topic,search_phrase,hook,length_sec,views,avg_watch_sec,finished_pct,likes,comments,shares,saves,follows,note`
-Leave unknown values blank; never estimate. Review batches, not single posts: about ten videos at a time. You may still look at one post when asked; call it a guess and name the missing numbers. Find the one or two that did something unusual, name what they share (usually the format, not the topic), and change **one** thing at a time. With little data, say so.
+
+- **New file:** write that header line first. **Existing file:** read its first line before you add anything. If it differs, do not add the row: show the difference, and offer to make a backup and add the missing columns at the end. Then follow the file's own column order.
+- Write rows with a CSV library if you can run code. By hand: put every text field in double quotes, double any quote inside it (`"He said ""no"", then left"`), and keep each row on one line.
+- Dates are `YYYY-MM-DD`. Numbers have no thousands separator, unit or % sign: `1200`, `4.5`.
+- One row per post. When newer numbers arrive, update its row; do not add another.
+- Leave unknown values blank; never estimate.
+
+Review batches, not single posts: about ten videos at a time. You may still look at one post when asked; call it a guess and name the missing numbers. Find the one or two that did something unusual, name what they share (usually the format, not the topic), and change **one** thing at a time. With little data, say so.
+
+## Files and privacy
+
+The profile and the logs hold private things, such as stories and the "never mention" list.
+
+- Save in `~/.social-skills/` unless they choose another place. Never save inside the skill folder: an update would delete the files.
+- Before you save in, or use files from, a project folder, check whether it is in a git repository. If it is, warn them that `git add .` could make these files public, and offer to add `social-profile.md` and `social-log-*.csv` to `.gitignore`. If git already tracks them, say that `.gitignore` is not enough: they need `git rm --cached`, and older commits still hold the content.
+- Never repeat a "never mention" item in a draft, a caption, a file name or a commit message.
