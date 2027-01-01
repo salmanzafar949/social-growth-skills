@@ -1,6 +1,6 @@
 ---
 name: grow-on-x
-description: Read this before you write, fix or judge any tweet or X (Twitter) post, even a one-line one, because a quick polish misses what makes strangers care. Helps grow an account honestly. Use whenever someone pastes or wants a post, tweet, hook, thread, reply, quote post, bio, pinned intro or launch announcement for X, asks what to post today, why a post flopped, who to reply to, or how to get more reach, followers or customers on X, even if they only say 'tweet this'.
+description: Read this before you write, fix or judge any tweet or X (Twitter) post, even a one-line one, because a quick polish misses what makes strangers care. Helps grow an account honestly. Use whenever someone pastes or wants a post, tweet, hook, thread, reply, quote post, bio, pinned intro or launch announcement for X, asks what to post today, why a post flopped, who to reply to, or how to get more reach, followers or customers on X, even if they only say 'tweet this'. Not for running paid ad campaigns, buying or automating engagement, or writing code for bots, schedulers or the X API.
 ---
 
 # Grow on X
@@ -9,7 +9,7 @@ description: Read this before you write, fix or judge any tweet or X (Twitter) p
 
 1. **Find the profile.** One file, `social-profile.md`, serves every platform: look in the current folder, then in `~/.social-skills/`. Read "Everywhere" and the "X" section. Facts from another platform's section stay there unless they say otherwise.
 2. **Profile found, but no X section?** Ask only for the handle and the goal here, then offer to add the section. Do not ask again for anything under "Everywhere".
-3. **No profile?** If they want one post now, work from what they gave you, mark every missing fact as `[you: ...]`, and ask one question, about the gap that matters most (placeholders do not count as questions). Otherwise ask the seven questions marked with a star in `assets/profile-template.md`. Offer to save the answers, and save only if they agree: see "Files and privacy".
+3. **No profile?** If they want just one post now, work from what they gave you, mark every missing fact as `[you: ...]`, and ask one question, about the gap that matters most (placeholders do not count as questions). Otherwise ask the seven questions marked with a star in `assets/profile-template.md`. Offer to save the answers, and save only if they agree: see "Files and privacy".
 4. Read this platform's log, `social-log-x.csv`, beside the profile, if it has rows. What worked on this account beats every general rule here.
 5. Read `references/platform.md` before giving advice about ranking, length, limits or labels. Each claim there says how sure we are and when it was checked. Platforms change often: if a check date is over three months old and the point matters, look it up again.
 
@@ -103,7 +103,7 @@ After each post, when they share the numbers, add a row to `social-log-x.csv`, b
 - One row per post. When newer numbers arrive, update its row; do not add another.
 - Leave unknown values blank; never estimate.
 
-Review batches, not single posts: about 30 posts at a time. You may still look at one post when asked; call it a guess and name the missing numbers. Find the one or two that did something unusual, name what they share (usually the format, not the topic), and change **one** thing at a time. With little data, say so.
+Review batches, not single ones: about 30 posts at a time. You may still look at one post when asked; call it a guess and name the missing numbers. Find the one or two that did something unusual, name what they share (usually the format, not the topic), and change **one** thing at a time. With little data, say so.
 
 ## Files and privacy
 

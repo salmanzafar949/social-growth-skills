@@ -1,6 +1,6 @@
 ---
 name: grow-on-instagram
-description: Plan, write and review Instagram Reels, carousels, Stories, captions and bios, and grow an account honestly. Use whenever someone wants a Reel idea or script, carousel, caption, hashtags, bio, content plan or account review for Instagram, asks why reach dropped or how to get followers or customers from Instagram, or wants a TikTok, Short or blog post turned into Instagram content, even if they just say 'post this on insta'.
+description: Plan, write and review Instagram Reels, carousels, Stories, captions and bios, and grow an account honestly. Use whenever someone wants a Reel idea or script, carousel, caption, hashtags, bio, content plan or account review for Instagram, asks why reach dropped or how to get followers or customers from Instagram, or wants a TikTok, Short or blog post turned into Instagram content, even if they just say 'post this on insta'. Not for running paid ad campaigns, buying or automating engagement, or writing code for bots, schedulers or the Instagram API.
 ---
 
 # Grow on Instagram
@@ -9,7 +9,7 @@ description: Plan, write and review Instagram Reels, carousels, Stories, caption
 
 1. **Find the profile.** One file, `social-profile.md`, serves every platform: look in the current folder, then in `~/.social-skills/`. Read "Everywhere" and the "Instagram" section. Facts from another platform's section stay there unless they say otherwise.
 2. **Profile found, but no Instagram section?** Ask only for the handle and the goal here, then offer to add the section. Do not ask again for anything under "Everywhere".
-3. **No profile?** If they want one post now, work from what they gave you, mark every missing fact as `[you: ...]`, and ask one question, about the gap that matters most (placeholders do not count as questions). Otherwise ask the seven questions marked with a star in `assets/profile-template.md`. Offer to save the answers, and save only if they agree: see "Files and privacy".
+3. **No profile?** If they want just one Reel, carousel or Story now, work from what they gave you, mark every missing fact as `[you: ...]`, and ask one question, about the gap that matters most (placeholders do not count as questions). Otherwise ask the seven questions marked with a star in `assets/profile-template.md`. Offer to save the answers, and save only if they agree: see "Files and privacy".
 4. Read this platform's log, `social-log-instagram.csv`, beside the profile, if it has rows. What worked on this account beats every general rule here.
 5. Read `references/platform.md` before giving advice about ranking, length, limits or labels. Each claim there says how sure we are and when it was checked. Platforms change often: if a check date is over three months old and the point matters, look it up again.
 
@@ -108,16 +108,16 @@ Ask for reach, watch time and skip rate first. Causes below are likely, not cert
 
 ## Log and review
 
-After each post, when they share the numbers, add a row to `social-log-instagram.csv`, beside the profile:
+After each Reel, carousel or Story, when they share the numbers, add a row to `social-log-instagram.csv`, beside the profile:
 `date,url,format,topic,hook,length_sec,reach,nonfollower_pct,avg_watch_sec,skip_pct,likes,sends,saves,follows,profile_visits,link_taps,note`
 
 - **New file:** write that header line first. **Existing file:** read its first line before you add anything. If it differs, do not add the row: show the difference, and offer to make a backup and add the missing columns at the end. Then follow the file's own column order.
 - Write rows with a CSV library if you can run code. By hand: put every text field in double quotes, double any quote inside it (`"He said ""no"", then left"`), and keep each row on one line.
 - Dates are `YYYY-MM-DD`. Numbers have no thousands separator, unit or % sign: `1200`, `4.5`.
-- One row per post. When newer numbers arrive, update its row; do not add another.
+- One row per Reel, carousel or Story. When newer numbers arrive, update its row; do not add another.
 - Leave unknown values blank; never estimate.
 
-Review batches, not single posts: about ten Reels or five carousels at a time. You may still look at one post when asked; call it a guess and name the missing numbers. Find the one or two that did something unusual, name what they share (usually the format, not the topic), and change **one** thing at a time. With little data, say so.
+Review batches, not single ones: about ten Reels or five carousels at a time. You may still look at one Reel, carousel or Story when asked; call it a guess and name the missing numbers. Find the one or two that did something unusual, name what they share (usually the format, not the topic), and change **one** thing at a time. With little data, say so.
 
 ## Files and privacy
 
