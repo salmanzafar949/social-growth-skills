@@ -1,0 +1,14 @@
+{
+  "name": "social-growth-skills",
+  "description": "Honest growth skills for X, YouTube, Instagram and TikTok.",
+  "owner": { "name": "Salman Zafar", "url": "https://github.com/salmanzafar949" },
+  "plugins": [
+    {
+      "name": "social-growth",
+      "source": "./",
+      "description": "Plan, write, check and review posts for X, YouTube, Instagram and TikTok. Every platform claim says how sure it is.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}
