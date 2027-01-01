@@ -5,9 +5,9 @@ Checked 2027-01-01.
 
 ## Ranking
 - Recommendations look at whether people choose, ignore or reject a video, then at average view duration, average percentage viewed and satisfaction [official: support.google.com/youtube/answer/141805 and 11914225].
-- Likes and dislikes matter "somewhat", as some of hundreds of signals [official, same pages].
-- Publish time is not known to affect long-term performance, except for live videos and premieres [official].
-- Breaks are not punished, and growth is not linked to the time between uploads [official].
+- Likes and dislikes matter "somewhat", as some of hundreds of signals [official: support.google.com/youtube/answer/141805].
+- Publish time is not known to affect long-term performance, except for live videos and premieres [official: support.google.com/youtube/answer/141805].
+- Breaks are not punished, and growth is not linked to the time between uploads [official: support.google.com/youtube/answer/141805].
 - Shorts: YouTube has not said that "viewed vs swiped away" is itself a ranking signal, but it is the clearest report of the choice each viewer makes. Studio: Analytics, Content, Shorts [opinion].
 
 ## Patterns for long videos [data: @RajAdonis, 97,426 videos from 2,436 business and AI channels; he sells YouTube services]

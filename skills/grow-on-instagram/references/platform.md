@@ -1,13 +1,13 @@
 # Instagram: what we know
 
 How sure we are: **[official]** the platform says so; **[code]** read in published code; **[data]** a third-party count (shows what goes together, not causes); **[opinion]** experienced creators, not proven.
-Checked 2027-01-01. Instagram's own pages could not be opened by our tools, so its statements are read through other sites' reports of them, or seen only in search results.
+Checked 2027-01-01. Most of Instagram's own pages could not be opened by our tools, so many of its statements are read through other sites' reports of them, or seen only in search results.
 
 ## Ranking
-- Separate systems rank feed, Stories, Reels and Explore [official, via https://buffer.com/resources/instagram-algorithms, the source of every "via Buffer" below].
+- Separate systems rank feed, Stories, Reels and Explore [official: https://about.instagram.com/blog/announcements/instagram-ranking-explained, May 2023; newer details via https://buffer.com/resources/instagram-algorithms, the source of every "via Buffer" below].
 - Instagram head Adam Mosseri names three signals as most important: watch time, likes per reach and sends per reach. Likes count slightly more for followers, sends slightly more for non-followers [official, via Buffer]. Ignore anyone who quotes exact multipliers; he has not given any.
-- Original posts get more distribution than reposts, and accounts that mostly repost are not recommended to non-followers [official, via Buffer].
-- Reels with another app's logo or watermark are pushed down. Your own branding is fine [official, via Buffer].
+- Original posts get more distribution than reposts, and accounts that mostly repost are not recommended to non-followers [official, via Buffer; Instagram's 2023 page also says reposted Reels are shown less: https://about.instagram.com/blog/announcements/instagram-ranking-explained].
+- Reels with another app's logo or watermark are pushed down. [official: https://about.instagram.com/blog/announcements/instagram-ranking-explained] Your own branding is fine [official, via Buffer].
 - At most five hashtags per post (December 2025). Mosseri: they do not increase reach, but help say what a post is about [official, via https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/].
 - Trial Reels go to non-followers first. Availability can differ by account [official, via Buffer].
 

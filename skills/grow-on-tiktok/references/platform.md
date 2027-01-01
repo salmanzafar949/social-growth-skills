@@ -5,8 +5,8 @@ Checked 2027-01-01.
 
 ## Ranking
 - For each person TikTok predicts the chance of liking, sharing, commenting or **skipping**, combines these into one score and ranks by it. Inputs include videos watched, finished, liked or skipped, plus language, region and when and where a video was posted [official: tiktok.com/transparency/recommendation-system].
-- A similarity check spaces out videos that are too alike, for example with the same sound [official].
-- Videos pass moderation before they can be recommended; some are allowed on TikTok but not in For You [official].
+- A similarity check spaces out videos that are too alike, for example with the same sound [official: https://www.tiktok.com/transparency/en/recommendation-system].
+- Videos pass moderation before they can be recommended; some are allowed on TikTok but not in For You, and an account that posts many such videos can become harder to find [official: https://www.tiktok.com/community-guidelines/en/accounts-features].
 - No official page gives exact weights. Guides that rank watch time first are reading behaviour, not documents [opinion: Hootsuite and others].
 - Captions, spoken words and on-screen text help TikTok understand and search a video [opinion: Hootsuite].
 - Content with a watermark or a simple GIF counts as unoriginal and may not be recommended [official rule, via https://blog.hootsuite.com/tiktok-algorithm/, the source of every "Hootsuite" here].
