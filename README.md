@@ -1,5 +1,7 @@
 # Social growth skills for AI agents
 
+[![skills.sh](https://skills.sh/b/salmanzafar949/social-growth-skills)](https://skills.sh/salmanzafar949/social-growth-skills)
+
 Four skills that help you plan, write, check and review posts, without fake numbers, bots or promises.
 
 | Skill | For |
